@@ -1,0 +1,375 @@
+{
+  "nodes": [
+    {
+      "id": "gn_Una_tarea",
+      "type": "group",
+      "label": "Una tarea",
+      "x": -450,
+      "y": 100,
+      "width": 600,
+      "height": 840
+    },
+    {
+      "id": "g_leyenda",
+      "type": "group",
+      "label": "Leyenda",
+      "x": -810,
+      "y": -40,
+      "width": 300,
+      "height": 360
+    },
+    {
+      "id": "orq",
+      "type": "text",
+      "text": "1 · Sesión principal\ncoordina; nunca arregla código",
+      "x": -130,
+      "y": 0,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "impl",
+      "type": "text",
+      "text": "4 · implementer · Haiku\nSonnet si la tarea va en prosa",
+      "x": -430,
+      "y": 140,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "sdd",
+      "type": "text",
+      "text": "2 · subagent-driven-development · hereda\nskill",
+      "x": -130,
+      "y": 140,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "worktrees",
+      "type": "text",
+      "text": "3 · using-git-worktrees · hereda\nespacio aislado\nskill",
+      "x": 170,
+      "y": 140,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "rev",
+      "type": "text",
+      "text": "5 · task-reviewer · Sonnet\nspec y calidad",
+      "x": -130,
+      "y": 280,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "gate",
+      "type": "text",
+      "text": "¿Spec ✅ y calidad aprobada?",
+      "x": -280,
+      "y": 420,
+      "width": 260,
+      "height": 80
+    },
+    {
+      "id": "informe",
+      "type": "text",
+      "text": "task-N-report.md\ninforme del implementer",
+      "x": 20,
+      "y": 420,
+      "width": 260,
+      "height": 80
+    },
+    {
+      "id": "rondas",
+      "type": "text",
+      "text": "6 · Rondas de arreglo\nmáximo 5; luego decide ella",
+      "x": -130,
+      "y": 560,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "rescate",
+      "type": "text",
+      "text": "7 · implementer nuevo · Sonnet\nrondas 4-5, un nivel más",
+      "x": -130,
+      "y": 700,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "rerev",
+      "type": "text",
+      "text": "8 · re-reviewer · Haiku\nsolo el diff del arreglo",
+      "x": -130,
+      "y": 840,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "final",
+      "type": "text",
+      "text": "9 · code-reviewer final · Opus\ntoda la rama, un arreglo",
+      "x": -130,
+      "y": 980,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "finishing",
+      "type": "text",
+      "text": "10 · finishing-a-development-branch · hereda\nintegrar la rama\nskill",
+      "x": -280,
+      "y": 1120,
+      "width": 260,
+      "height": 80,
+      "color": "6"
+    },
+    {
+      "id": "ledger",
+      "type": "text",
+      "text": "progress.md\nledger: rondas y decisiones",
+      "x": 20,
+      "y": 1120,
+      "width": 260,
+      "height": 80
+    },
+    {
+      "id": "persona",
+      "type": "text",
+      "text": "Persona\nsolo en 4 casos y al final",
+      "x": -130,
+      "y": 1260,
+      "width": 260,
+      "height": 80,
+      "color": "1"
+    },
+    {
+      "id": "leyenda-0",
+      "type": "text",
+      "text": "Nº · agente · modelo",
+      "x": -790,
+      "y": 0,
+      "width": 260,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "id": "leyenda-1",
+      "type": "text",
+      "text": "Nº · skill · modelo\nskill",
+      "x": -790,
+      "y": 80,
+      "width": 260,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "id": "leyenda-2",
+      "type": "text",
+      "text": "Persona",
+      "x": -790,
+      "y": 160,
+      "width": 260,
+      "height": 60,
+      "color": "1"
+    },
+    {
+      "id": "leyenda-3",
+      "type": "text",
+      "text": "Sin color: no decide Claude",
+      "x": -790,
+      "y": 240,
+      "width": 260,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "orq",
+      "fromSide": "bottom",
+      "toNode": "sdd",
+      "toSide": "top",
+      "label": "sigue sus pasos"
+    },
+    {
+      "id": "e1",
+      "fromNode": "orq",
+      "fromSide": "bottom",
+      "toNode": "worktrees",
+      "toSide": "top",
+      "label": "antes de empezar"
+    },
+    {
+      "id": "e2",
+      "fromNode": "orq",
+      "fromSide": "bottom",
+      "toNode": "impl",
+      "toSide": "top",
+      "label": "brief de la tarea"
+    },
+    {
+      "id": "e3",
+      "fromNode": "orq",
+      "fromSide": "bottom",
+      "toNode": "persona",
+      "toSide": "top",
+      "label": "solo si es irreversible o sin salida"
+    },
+    {
+      "id": "e4",
+      "fromNode": "impl",
+      "fromSide": "bottom",
+      "toNode": "rev",
+      "toSide": "top",
+      "label": "DONE: diff en un fichero"
+    },
+    {
+      "id": "e5",
+      "fromNode": "rev",
+      "fromSide": "bottom",
+      "toNode": "gate",
+      "toSide": "top",
+      "label": "dos veredictos"
+    },
+    {
+      "id": "e6",
+      "fromNode": "gate",
+      "fromSide": "bottom",
+      "toNode": "rondas",
+      "toSide": "top",
+      "label": "Critical o Important"
+    },
+    {
+      "id": "e7",
+      "fromNode": "gate",
+      "fromSide": "bottom",
+      "toNode": "impl",
+      "toSide": "top",
+      "label": "aprobada: siguiente tarea"
+    },
+    {
+      "id": "e8",
+      "fromNode": "gate",
+      "fromSide": "bottom",
+      "toNode": "final",
+      "toSide": "top",
+      "label": "aprobada la última"
+    },
+    {
+      "id": "e9",
+      "fromNode": "rondas",
+      "fromSide": "bottom",
+      "toNode": "impl",
+      "toSide": "top",
+      "label": "rondas 1-3: retoma el mismo"
+    },
+    {
+      "id": "e10",
+      "fromNode": "rondas",
+      "fromSide": "bottom",
+      "toNode": "rescate",
+      "toSide": "top",
+      "label": "rondas 4-5"
+    },
+    {
+      "id": "e11",
+      "fromNode": "rescate",
+      "fromSide": "bottom",
+      "toNode": "rerev",
+      "toSide": "top",
+      "label": "diff del arreglo"
+    },
+    {
+      "id": "e12",
+      "fromNode": "impl",
+      "fromSide": "bottom",
+      "toNode": "rerev",
+      "toSide": "top",
+      "label": "arreglo de las rondas 1-3"
+    },
+    {
+      "id": "e13",
+      "fromNode": "rerev",
+      "fromSide": "bottom",
+      "toNode": "final",
+      "toSide": "top",
+      "label": "resuelto y era la última"
+    },
+    {
+      "id": "e14",
+      "fromNode": "rerev",
+      "fromSide": "bottom",
+      "toNode": "gate",
+      "toSide": "top",
+      "label": "ADDRESSED o no"
+    },
+    {
+      "id": "e15",
+      "fromNode": "final",
+      "fromSide": "bottom",
+      "toNode": "finishing",
+      "toSide": "top",
+      "label": "revisión limpia"
+    },
+    {
+      "id": "e16",
+      "fromNode": "finishing",
+      "fromSide": "bottom",
+      "toNode": "persona",
+      "toSide": "top",
+      "label": "elige cómo integrar"
+    },
+    {
+      "id": "e17",
+      "fromNode": "impl",
+      "fromSide": "bottom",
+      "toNode": "informe",
+      "toSide": "top",
+      "label": "informe completo"
+    },
+    {
+      "id": "e18",
+      "fromNode": "rev",
+      "fromSide": "bottom",
+      "toNode": "informe",
+      "toSide": "top"
+    },
+    {
+      "id": "e19",
+      "fromNode": "rondas",
+      "fromSide": "bottom",
+      "toNode": "ledger",
+      "toSide": "top",
+      "label": "cada ronda y cada Ruling"
+    },
+    {
+      "id": "e20",
+      "fromNode": "orq",
+      "fromSide": "bottom",
+      "toNode": "ledger",
+      "toSide": "top",
+      "label": "para retomar tras compactar"
+    },
+    {
+      "id": "e21",
+      "fromNode": "final",
+      "fromSide": "bottom",
+      "toNode": "ledger",
+      "toSide": "top",
+      "label": "aplazados y aparcados"
+    }
+  ]
+}
